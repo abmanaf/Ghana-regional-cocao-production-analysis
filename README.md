@@ -1,8 +1,8 @@
-# Ghana Cocoa Production Dashboard — Power BI Project
+# Ghana Cocoa Production Dashboard
 
 ## 📊 Project Overview
 
-This project presents an interactive Power BI dashboard analyzing historical cocoa production across regions in Ghana from **1960 to 2020**. The project demonstrates a full real-world analytics workflow — from raw source data collection to database modeling, querying, statistical analysis, and dashboard storytelling.
+This project presents an interactive Power BI dashboard analyzing historical cocoa production across regions in Ghana from **1960 to 2020**. The project demonstrates a full real-world analytics workflow from raw source data collection to database modeling, querying, statistical analysis, and dashboard storytelling.
 
 The dashboard transforms production records into actionable insights using SQL, Supabase, Excel, and Power BI.
 
@@ -176,6 +176,6 @@ README.md
 
 ## 💬 Notes
 
-This project was built as a practical portfolio exercise to demonstrate real-world data analyst workflow — from raw public data to structured insights and visual storytelling.
+This project was built as a practical portfolio exercise to demonstrate real-world data analyst workflow from raw public data to structured insights and visual storytelling.
 
 Feedback and suggestions are welcome.
